@@ -1,0 +1,10 @@
+pandas
+scikit-learn
+matplotlib
+seaborn
+lightgbm
+streamlit
+plotly
+pyarrow
+joblib
+meteostat

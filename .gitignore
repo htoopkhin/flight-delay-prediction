@@ -1,0 +1,13 @@
+# Virtual environment (large, specific to your laptop)
+.venv/
+
+# Data files (too large for GitHub; README will explain where to download)
+data/
+
+# Python / Jupyter clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Created by a VS Code extension, not part of this project
+.github/
